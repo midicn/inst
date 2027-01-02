@@ -28,7 +28,7 @@ This curated discovery index grants no model-training or third-party material ri
 - [板鼓 · 乐器图鉴](https://inst.midicn.com/bangu/): 一张只有五厘米在响的鼓 —— 它凭什么指挥整个戏班
 - [梆子 · 乐器图鉴](https://inst.midicn.com/bangzi/): 两根木棒，给一整个声腔起了名字
 - [板胡 · 乐器图鉴](https://inst.midicn.com/banhu/): 与二胡同族，只把共鸣体的皮换成了一块木板 —— 而这块板写进了它的名字里
-- [班苏里笛 · 乐器图鉴](https://inst.midicn.com/bansuri/): 一根竹子、六个指孔——音准靠滚管与半孔
+- [五弦班卓的爪击奏法 · 乐器图鉴](https://inst.midicn.com/banjo-clawhammer/): Clawhammer 用右手食指与拇指形成向下敲击的“爪形”。
 
 ## English
 
